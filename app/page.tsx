@@ -13,8 +13,7 @@ export default function Page() {
             Marine Street solves complexity for companies that touch real estate.
           </h1>
           <p className="hero-sub settle settle-3">
-            We provide outsourced real estate leadership and hands-on engineering for midsize
-            companies, working alongside the people who know the business.
+            We provide outsourced real estate leadership and hands-on engineering for real estate investors and midsize companies with multiple locations.
           </p>
           <a href="#contact" className="hero-cta settle settle-4">Let&apos;s Connect</a>
         </div>
@@ -39,10 +38,7 @@ export default function Page() {
               <span className="flow-mark" aria-hidden="true">{"/"}<b>{"/"}</b></span>
               <h3>Build</h3>
               <p>
-                Build is a continuation of the advisory work: our own products, plus solutions
-                engineered for each client, all grounded in 20+ years of real estate experience.
-                It evolves as the business does, and we&apos;re there to help navigate
-                complexity across the life of the firm.
+                What did we promise the lender? If it takes three people to reconstruct one conversation, start there. We bring 20 years of real estate experience to the design of software we build around your strategy, connect to your records and maintain as your business changes.
               </p>
             </li>
             <li className="flow-step">
@@ -88,6 +84,33 @@ export default function Page() {
         </div>
       </section>
 
+      <section className="solutions" id="solutions" aria-labelledby="solutions-heading">
+        <div className="container">
+          <div className="solutions-intro">
+            <div>
+              <p className="section-label">Solutions</p>
+              <h2 className="section-title" id="solutions-heading">Software that fits the way you work.</h2>
+            </div>
+            <p>We tailor Tessera and Alan to the decisions your team makes every week. See what changed, who made the decision and who owes the next call.</p>
+          </div>
+          <div className="solutions-grid">
+            <article>
+              <h3>Tessera</h3>
+              <h4>Firm memory for real estate investors and operators</h4>
+              <p>In August, a broker told you a partner might sell a stake worth about $12 million in an Anaheim industrial park if the largest tenant renewed. In December, the tenant signed a 5-year extension. Tessera connects that news to your August voice note. A colleague now knows why it&apos;s time to call.</p>
+              <a href="https://tess.marine-street.com/landing">Explore Tessera <span aria-hidden="true">↗</span></a>
+            </article>
+            <article>
+              <h3>Alan</h3>
+              <h4>Real estate planning for multi-site companies</h4>
+              <p>Your lease runs another 12 months. Your option expires in 90 days. Alan brings lease terms and site performance together so your team can compare renewing, relocating or closing while you still have a choice.</p>
+              <a href="https://alan.marine-street.com/">Explore Alan <span aria-hidden="true">↗</span></a>
+            </article>
+          </div>
+          <p className="solutions-note">Illustrative examples. The properties, dates and figures are fictional.</p>
+        </div>
+      </section>
+
       <section className="view" id="view" aria-labelledby="view-heading">
         <div className="container view-grid">
           <div className="view-intro">
@@ -96,8 +119,8 @@ export default function Page() {
           </div>
           <ol className="view-points">
             <li><span className="view-number" aria-hidden="true">01</span><p>Extend the team’s judgment and help it improve</p></li>
-            <li><span className="view-number" aria-hidden="true">02</span><p>Give people more time for decisions and relationships</p></li>
-            <li><span className="view-number" aria-hidden="true">03</span><p>Turn what the team creates into knowledge the firm can use</p></li>
+            <li><span className="view-number" aria-hidden="true">02</span><p>Give people more time for the decisions and relationships only they can handle</p></li>
+            <li><span className="view-number" aria-hidden="true">03</span><p>Make commitments visible so everyone knows who is responsible and when to follow up</p></li>
             <li><span className="view-number" aria-hidden="true">04</span><p>Keep control as the tools change</p></li>
             <li><span className="view-number" aria-hidden="true">05</span><p>Start with one part of the business</p></li>
           </ol>
