@@ -28,10 +28,7 @@ export default function Page() {
               <span className="flow-mark" aria-hidden="true"><b>{"/"}</b></span>
               <h3>Advise</h3>
               <p>
-                Strategic partnership for companies and real estate firms navigating
-                complexity. Outsourced chief investment officer and head of real estate roles, board support,
-                capital markets strategy and execution, and hands-on technology implementation
-                for firms that know they need to move and aren&apos;t sure where to start.
+                We can serve as your chief investment officer or head of real estate. We work alongside management and the board on portfolio strategy, financing and negotiations.
               </p>
             </li>
             <li className="flow-step">
@@ -45,10 +42,7 @@ export default function Page() {
               <span className="flow-mark" aria-hidden="true">{"//"}<b>{"/"}</b></span>
               <h3>Invest</h3>
               <p>
-                The intersection of real estate and technology that we and our clients live in
-                every day, from assets where power and energy drive the value to companies
-                building for real estate. We invest alongside the people and platforms we work
-                with.
+                We invest alongside our partners in real estate and in companies building technology for the industry. One area of focus is property where access to power drives value.
               </p>
             </li>
           </ol>
@@ -62,22 +56,13 @@ export default function Page() {
             <div className="audience-card">
               <h3>Companies That Use Real Estate</h3>
               <p>
-                Multi-site companies whose locations drive the business, often 20 to 150 of
-                them, from logistics and 3PL to retail and restaurants. We act as your
-                outsourced head of real estate: portfolio strategy, renewals, negotiation and
-                site selection, without adding headcount. Behind it sits a single source of
-                record. Every lease, site and capital decision lives in one place, with real
-                estate intelligence your CEO, CFO and board can rely on.
+                We work with logistics companies, retailers and restaurant groups, often with 20 to 150 locations. As your outsourced head of real estate, we help decide where to grow, which leases to renegotiate and when to exit a site.
               </p>
             </div>
             <div className="audience-card">
               <h3>Real Estate Investors &amp; Operators</h3>
               <p>
-                LP investors, operators and family offices, with particular focus on firms
-                with 5 to 20 deal principals. We work across the firm, from technology strategy
-                and implementation to relationship and market intelligence, deal flow and
-                diligence, so the context behind every relationship and deal compounds inside
-                the firm.
+                We help investors, operators and family offices allocate capital, structure investments and keep lenders and investors informed when plans change. Our focus is on firms with 5 to 20 deal principals.
               </p>
             </div>
           </div>
@@ -89,20 +74,20 @@ export default function Page() {
           <div className="solutions-intro">
             <div>
               <p className="section-label">Solutions</p>
-              <h2 className="section-title" id="solutions-heading">Software that fits the way you work.</h2>
+              <h2 className="section-title" id="solutions-heading">Built by Marine Street around the way you work.</h2>
             </div>
-            <p>We tailor Tessera and Alan to the decisions your team makes every week. See what changed, who made the decision and who owes the next call.</p>
+            <p>Which decisions and relationships deserve more of your team&apos;s time? We start there. Our real estate and engineering partners work with you to tailor Tessera or Alan to your strategy, then maintain and improve the system as your business changes.</p>
           </div>
           <div className="solutions-grid">
             <article>
               <h3>Tessera</h3>
               <h4>Firm memory for real estate investors and operators</h4>
-              <p>In August, a broker told you a partner might sell a stake worth about $12 million in an Anaheim industrial park if the largest tenant renewed. In December, the tenant signed a 5-year extension. Tessera connects that news to your August voice note. A colleague now knows why it&apos;s time to call.</p>
+              <p>A broker&apos;s advice in August? Call back if the largest tenant renews. A partner might sell a $12 million stake in an Anaheim industrial park. In December, the tenant signed a 5-year extension. Tessera connects that news to your August voice note so a colleague knows who to call and why.</p>
               <a href="https://tess.marine-street.com/landing">Explore Tessera <span aria-hidden="true">↗</span></a>
             </article>
             <article>
               <h3>Alan</h3>
-              <h4>Real estate planning for multi-site companies</h4>
+              <h4>Portfolio decisions for multi-site companies</h4>
               <p>Your lease runs another 12 months. Your option expires in 90 days. Alan brings lease terms and site performance together so your team can compare renewing, relocating or closing while you still have a choice.</p>
               <a href="https://alan.marine-street.com/">Explore Alan <span aria-hidden="true">↗</span></a>
             </article>
