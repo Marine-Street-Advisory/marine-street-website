@@ -82,7 +82,8 @@ export default function Page() {
             <article>
               <h3>Tessera</h3>
               <h4>Firm memory for real estate investors and operators</h4>
-              <p>A broker&apos;s advice in August? Call back if the largest tenant renews. A partner might sell a $12 million stake in an Anaheim industrial park. In December, the tenant signed a 5-year extension. Tessera connects that news to your August voice note so a colleague knows who to call and why.</p>
+              <p>Tessera connects the people, properties, markets and capital behind your investment decisions. Your team can see what you knew at the time, why you acted and how the investment played out.</p>
+              <p>Marine Street builds and maintains the software and AI workflows around your firm. As you grow, more people can draw on your partners&apos; judgment, see who owns the next decision and spend time with the people behind each deal.</p>
               <a href="https://tess.marine-street.com/landing">Explore Tessera <span aria-hidden="true">↗</span></a>
             </article>
             <article>
@@ -92,7 +93,7 @@ export default function Page() {
               <a href="https://alan.marine-street.com/">Explore Alan <span aria-hidden="true">↗</span></a>
             </article>
           </div>
-          <p className="solutions-note">Illustrative examples. The properties, dates and figures are fictional.</p>
+          <p className="solutions-note">The lease dates in the Alan example are illustrative.</p>
         </div>
       </section>
 
