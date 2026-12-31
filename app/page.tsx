@@ -175,7 +175,7 @@ export default function Page() {
         <div className="container">
           <p className="section-label">Principals</p>
           <p className="principals-lede">
-            Marine Street helps companies become more capable by bringing real estate judgment, technology strategy and engineering together.
+            We help companies rethink what’s possible and build the capabilities to achieve it.
           </p>
           <div className="principals-grid">
             <div>
