@@ -147,9 +147,9 @@ export default function Page() {
           <div className="solutions-intro">
             <div>
               <p className="section-label">Solutions</p>
-              <h2 className="section-title" id="solutions-heading">Marine Street is the relationship.</h2>
+              <h2 className="section-title" id="solutions-heading">Built around your business. Designed to evolve with it.</h2>
             </div>
-            <p>Tessera and Alan are solutions we bring to that relationship. We work with your team to shape each one around the decisions you make and the way you operate.</p>
+            <p>Tessera and Alan are solutions we build around your business. We work directly with your team to design, implement and continuously improve them as your strategy and priorities evolve.</p>
           </div>
           <div className="solutions-grid">
             <article>
