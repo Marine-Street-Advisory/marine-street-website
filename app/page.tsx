@@ -28,27 +28,21 @@ export default function Page() {
               <span className="flow-mark" aria-hidden="true"><b>{"/"}</b></span>
               <h3>Advise</h3>
               <p>
-                Strategic partnership for companies and real estate firms navigating
-                complexity. Outsourced chief investment officer and head of real estate roles, board support,
-                capital markets strategy and execution, and hands-on technology implementation
-                for firms that know they need to move and aren&apos;t sure where to start.
+                Strategic partnership for companies and real estate firms navigating complexity. We advise executive teams, boards and investors on real estate strategy, capital markets and technology. We work alongside management to execute strategy, extend the reach of senior judgment and, where needed, provide fractional executive leadership.
               </p>
             </li>
             <li className="flow-step">
               <span className="flow-mark" aria-hidden="true">{"/"}<b>{"/"}</b></span>
               <h3>Build</h3>
               <p>
-                Build is a continuation of the advisory work: our own products, plus solutions
-                engineered for each client, all grounded in 20+ years of real estate experience.
-                It evolves as the business does, and we&apos;re there to help navigate
-                complexity across the life of the firm.
+                We bring real estate experience and systems engineering together to solve business problems, working alongside your team from strategy through implementation. We evaluate and connect existing technology, design custom software solutions and build automation and AI capabilities around the way your business operates.
               </p>
             </li>
             <li className="flow-step">
               <span className="flow-mark" aria-hidden="true">{"//"}<b>{"/"}</b></span>
               <h3>Invest</h3>
               <p>
-                We invest alongside the operators and platforms we work with, where real estate and technology intersect. We look for opportunities where our operating experience and technical expertise give us a better understanding of risk and value.
+                We invest alongside the operators and platforms we work with, where real estate and technology intersect. We look for opportunities where our operating experience and technical expertise give us a deeper understanding of risk and a distinct advantage in creating value.
               </p>
             </li>
           </ol>
