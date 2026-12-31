@@ -13,7 +13,7 @@ export default function Page() {
             Marine Street solves complexity for companies that touch real estate.
           </h1>
           <p className="hero-sub settle settle-3">
-            We provide outsourced real estate leadership and hands-on engineering for real estate investors and midsize companies with multiple locations.
+            We provide senior real estate leadership, strategic advisory and hands-on engineering, working alongside the people who know your business.
           </p>
           <a href="#contact" className="hero-cta settle settle-4">Let&apos;s Connect</a>
         </div>
@@ -42,7 +42,7 @@ export default function Page() {
               <span className="flow-mark" aria-hidden="true">{"//"}<b>{"/"}</b></span>
               <h3>Invest</h3>
               <p>
-                We invest alongside our partners in real estate and in companies building technology for the industry. One area of focus is property where access to power drives value.
+                We invest alongside the operators and platforms we work with, where real estate and technology intersect. We look for opportunities where our operating experience and technical expertise give us a better understanding of risk and value.
               </p>
             </li>
           </ol>
@@ -74,26 +74,26 @@ export default function Page() {
           <div className="solutions-intro">
             <div>
               <p className="section-label">Solutions</p>
-              <h2 className="section-title" id="solutions-heading">Built by Marine Street around the way you work.</h2>
+              <h2 className="section-title" id="solutions-heading">Marine Street is the relationship.</h2>
             </div>
-            <p>Which decisions and relationships deserve more of your team&apos;s time? We start there. Our real estate and engineering partners work with you to tailor Tessera or Alan to your strategy, then maintain and improve the system as your business changes.</p>
+            <p>Tessera and Alan are solutions we bring to that relationship. We work with your team to shape each one around the decisions you make and the way you operate.</p>
           </div>
           <div className="solutions-grid">
             <article>
               <h3>Tessera</h3>
               <h4>Firm memory for real estate investors and operators</h4>
-              <p>Tessera connects the people, properties, markets and capital behind your investment decisions. Your team can see what you knew at the time, why you acted and how the investment played out.</p>
-              <p>Marine Street builds and maintains the software and AI workflows around your firm. As you grow, more people can draw on your partners&apos; judgment, see who owns the next decision and spend time with the people behind each deal.</p>
+              <p>Tessera connects your firm’s relationships, properties, markets, capital and investment decisions. It makes the experience of your firm available to the people making decisions today.</p>
+              <p>Marine Street builds and maintains Tessera around your business, extending what your team can accomplish through connected software, automation and specialized AI agents.</p>
               <a href="https://tess.marine-street.com/landing">Explore Tessera <span aria-hidden="true">↗</span></a>
             </article>
             <article>
               <h3>Alan</h3>
-              <h4>Portfolio decisions for multi-site companies</h4>
-              <p>Your lease runs another 12 months. Your option expires in 90 days. Alan brings lease terms and site performance together so your team can compare renewing, relocating or closing while you still have a choice.</p>
+              <h4>Connected intelligence for multi-site businesses</h4>
+              <p>Alan brings financial, operating and real estate information together so leadership can see how the business is performing, where to act and whether those actions are working.</p>
+              <p>Marine Street helps put that information to work through tailored systems, executive advisory and hands-on leadership.</p>
               <a href="https://alan.marine-street.com/">Explore Alan <span aria-hidden="true">↗</span></a>
             </article>
           </div>
-          <p className="solutions-note">The lease dates in the Alan example are illustrative.</p>
         </div>
       </section>
 
@@ -102,13 +102,44 @@ export default function Page() {
           <div className="view-intro">
             <p className="section-label">Technology and adoption</p>
             <h2 className="section-title" id="view-heading">A View from Our Seat</h2>
+            <p className="view-lede">Real estate runs on judgment and relationships built over years. Technology should give your people more time for both.</p>
           </div>
           <ol className="view-points">
-            <li><span className="view-number" aria-hidden="true">01</span><p>Extend the team’s judgment and help it improve</p></li>
-            <li><span className="view-number" aria-hidden="true">02</span><p>Give people more time for the decisions and relationships only they can handle</p></li>
-            <li><span className="view-number" aria-hidden="true">03</span><p>Make commitments visible so everyone knows who is responsible and when to follow up</p></li>
-            <li><span className="view-number" aria-hidden="true">04</span><p>Keep control as the tools change</p></li>
-            <li><span className="view-number" aria-hidden="true">05</span><p>Start with one part of the business</p></li>
+            <li>
+              <span className="view-number" aria-hidden="true">01</span>
+              <div>
+                <h3>Technology should multiply human interaction.</h3>
+                <p>Let the system pull together the last three conversations. Make time for the fourth.</p>
+              </div>
+            </li>
+            <li>
+              <span className="view-number" aria-hidden="true">02</span>
+              <div>
+                <h3>Extend the reach of your best judgment.</h3>
+                <p>Make the experience of your senior people available to everyone responsible for carrying out your strategy.</p>
+              </div>
+            </li>
+            <li>
+              <span className="view-number" aria-hidden="true">03</span>
+              <div>
+                <h3>Connect what your firm knows.</h3>
+                <p>Bring relationships, information and decisions together so people can see what changed, who is responsible and what needs attention.</p>
+              </div>
+            </li>
+            <li>
+              <span className="view-number" aria-hidden="true">04</span>
+              <div>
+                <h3>Make each decision improve the next.</h3>
+                <p>Compare what you expected with what happened. Carry that experience into the next decision.</p>
+              </div>
+            </li>
+            <li>
+              <span className="view-number" aria-hidden="true">05</span>
+              <div>
+                <h3>Keep what your firm learns.</h3>
+                <p>Your knowledge, methods and operating history should stay with your organization as people and technology change.</p>
+              </div>
+            </li>
           </ol>
         </div>
       </section>
@@ -117,9 +148,7 @@ export default function Page() {
         <div className="container">
           <p className="section-label">Principals</p>
           <p className="principals-lede">
-            Every real estate decision now comes with a technology decision.
-            <br />
-            We bring senior judgment to both.
+            Marine Street helps companies become more capable by bringing real estate judgment, technology strategy and engineering together.
           </p>
           <div className="principals-grid">
             <div>
