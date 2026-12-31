@@ -163,8 +163,9 @@ export default function Page() {
             <article>
               <h3>Alan</h3>
               <h4>Connected intelligence for multi-site businesses</h4>
-              <p>Alan brings financial, operating and real estate information together so leadership can see how the business is performing, where to act and whether those actions are working.</p>
-              <p>Marine Street helps put that information to work through tailored systems, executive advisory and hands-on leadership.</p>
+              <p>Every decision about growth, capital and real estate has implications across your business.</p>
+              <p>Alan connects financial performance, operations and real estate across the systems your team uses, helping you uncover opportunities, anticipate risks and understand how decisions in one part of the business affect another.</p>
+              <p>Marine Street builds and manages Alan around your organization, extending the reach of your team’s judgment and freeing leadership to focus on growing the business.</p>
               <a href="https://alan.marine-street.com/">Explore Alan <span aria-hidden="true">↗</span></a>
             </article>
           </div>
