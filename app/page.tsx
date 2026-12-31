@@ -28,14 +28,20 @@ export default function Page() {
               <span className="flow-mark" aria-hidden="true"><b>{"/"}</b></span>
               <h3>Advise</h3>
               <p>
-                We can serve as your chief investment officer or head of real estate. We work alongside management and the board on portfolio strategy, financing and negotiations.
+                Strategic partnership for companies and real estate firms navigating
+                complexity. Outsourced chief investment officer and head of real estate roles, board support,
+                capital markets strategy and execution, and hands-on technology implementation
+                for firms that know they need to move and aren&apos;t sure where to start.
               </p>
             </li>
             <li className="flow-step">
               <span className="flow-mark" aria-hidden="true">{"/"}<b>{"/"}</b></span>
               <h3>Build</h3>
               <p>
-                What did we promise the lender? If it takes three people to reconstruct one conversation, start there. We bring 20 years of real estate experience to the design of software we build around your strategy, connect to your records and maintain as your business changes.
+                Build is a continuation of the advisory work: our own products, plus solutions
+                engineered for each client, all grounded in 20+ years of real estate experience.
+                It evolves as the business does, and we&apos;re there to help navigate
+                complexity across the life of the firm.
               </p>
             </li>
             <li className="flow-step">
