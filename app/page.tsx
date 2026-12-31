@@ -56,13 +56,13 @@ export default function Page() {
             <div className="audience-card">
               <h3>Companies That Use Real Estate</h3>
               <p>
-                We work with logistics companies, retailers and restaurant groups, often with 20 to 150 locations. As your outsourced head of real estate, we help decide where to grow, which leases to renegotiate and when to exit a site.
+                We work with multi-site businesses across logistics, retail and restaurants. We help leadership teams connect operating performance, real estate strategy and capital allocation to determine where to grow, reinvest or exit. We design and implement technology solutions, support existing teams and serve as a fractional Head of Real Estate when needed.
               </p>
             </div>
             <div className="audience-card">
               <h3>Real Estate Investors &amp; Operators</h3>
               <p>
-                We help investors, operators and family offices allocate capital, structure investments and keep lenders and investors informed when plans change. Our focus is on firms with 5 to 20 deal principals.
+                We work with investors, operators and family offices to refine investment strategy, allocate capital and improve execution. We design and implement technology solutions that connect relationships, investment decisions and operating performance. We also provide transaction support and fractional investment leadership.
               </p>
             </div>
           </div>
