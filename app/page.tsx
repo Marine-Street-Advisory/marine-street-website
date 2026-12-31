@@ -1,6 +1,32 @@
 import Image from "next/image";
 import Nav from "./components/Nav";
 
+// Scattered tiles resolve into the greens and gold of Tessera’s mosaic.
+const mosaicRows = [
+  "    1   1  23 324 1 ",
+  " 1   2  21344235431 ",
+  "   1  3342543346332 ",
+  "1   2432463425534421",
+  "  2  1325435533242  ",
+  "    1  23233462 31  ",
+  "      1 1 22 13  1  ",
+];
+const tileColors = ["", "#29454b", "#315b50", "#438061", "#72a782", "#b7ceb0", "#e3bd78"];
+
+function TesseraMosaic() {
+  return (
+    <svg className="tessera-mosaic" viewBox="0 0 179 62" preserveAspectRatio="xMaxYMid meet" aria-hidden="true">
+      {mosaicRows.map((row, y) => (
+        <g key={y} transform={`translate(0 ${y * 9})`}>
+          {Array.from(row, (tile, x) => tile === " " ? null : (
+            <rect key={x} x={x * 9} width="7" height="7" rx="1.35" fill={tileColors[Number(tile)]} />
+          ))}
+        </g>
+      ))}
+    </svg>
+  );
+}
+
 export default function Page() {
   return (
     <>
@@ -69,34 +95,6 @@ export default function Page() {
         </div>
       </section>
 
-      <section className="solutions" id="solutions" aria-labelledby="solutions-heading">
-        <div className="container">
-          <div className="solutions-intro">
-            <div>
-              <p className="section-label">Solutions</p>
-              <h2 className="section-title" id="solutions-heading">Marine Street is the relationship.</h2>
-            </div>
-            <p>Tessera and Alan are solutions we bring to that relationship. We work with your team to shape each one around the decisions you make and the way you operate.</p>
-          </div>
-          <div className="solutions-grid">
-            <article>
-              <h3>Tessera</h3>
-              <h4>Firm memory for real estate investors and operators</h4>
-              <p>Tessera connects your firm’s relationships, properties, markets, capital and investment decisions. It makes the experience of your firm available to the people making decisions today.</p>
-              <p>Marine Street builds and maintains Tessera around your business, extending what your team can accomplish through connected software, automation and specialized AI agents.</p>
-              <a href="https://tess.marine-street.com/landing">Explore Tessera <span aria-hidden="true">↗</span></a>
-            </article>
-            <article>
-              <h3>Alan</h3>
-              <h4>Connected intelligence for multi-site businesses</h4>
-              <p>Alan brings financial, operating and real estate information together so leadership can see how the business is performing, where to act and whether those actions are working.</p>
-              <p>Marine Street helps put that information to work through tailored systems, executive advisory and hands-on leadership.</p>
-              <a href="https://alan.marine-street.com/">Explore Alan <span aria-hidden="true">↗</span></a>
-            </article>
-          </div>
-        </div>
-      </section>
-
       <section className="view" id="view" aria-labelledby="view-heading">
         <div className="container view-grid">
           <div className="view-intro">
@@ -141,6 +139,35 @@ export default function Page() {
               </div>
             </li>
           </ol>
+        </div>
+      </section>
+
+      <section className="solutions" id="solutions" aria-labelledby="solutions-heading">
+        <div className="container">
+          <div className="solutions-intro">
+            <div>
+              <p className="section-label">Solutions</p>
+              <h2 className="section-title" id="solutions-heading">Marine Street is the relationship.</h2>
+            </div>
+            <p>Tessera and Alan are solutions we bring to that relationship. We work with your team to shape each one around the decisions you make and the way you operate.</p>
+          </div>
+          <div className="solutions-grid">
+            <article>
+              <h3 className="tessera-heading">Tessera<TesseraMosaic /></h3>
+              <h4>Firm memory for real estate investors and operators</h4>
+              <p>Every relationship, conversation, investment and decision is a piece of a larger picture.</p>
+              <p>Tessera brings those pieces together across the tools and systems your team already uses. By connecting people, properties, markets and capital, your firm can uncover relationships, recognize opportunities earlier and apply its collective experience to each new decision.</p>
+              <p>Marine Street builds and maintains Tessera around your firm, incorporating automation and specialized AI agents to extend the reach of your team and give your people more time for the relationships and decisions that matter most.</p>
+              <a href="https://tess.marine-street.com/landing">Explore Tessera <span aria-hidden="true">↗</span></a>
+            </article>
+            <article>
+              <h3>Alan</h3>
+              <h4>Connected intelligence for multi-site businesses</h4>
+              <p>Alan brings financial, operating and real estate information together so leadership can see how the business is performing, where to act and whether those actions are working.</p>
+              <p>Marine Street helps put that information to work through tailored systems, executive advisory and hands-on leadership.</p>
+              <a href="https://alan.marine-street.com/">Explore Alan <span aria-hidden="true">↗</span></a>
+            </article>
+          </div>
         </div>
       </section>
 
