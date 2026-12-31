@@ -124,6 +124,7 @@ section { padding: var(--space-xl) 0; }
 .principal-link a { color: var(--silver); }
 .principal-link a:hover { color: var(--white); }
 .principal-bio { font-size: 1rem; color: var(--mist); margin-top: 1.5rem; }
+.principal-bio p + p { margin-top: 1rem; }
 .principal-meta { font-size: .95rem; color: var(--silver); margin-top: 1rem; }
 .principal-meta strong { color: var(--mist); font-weight: 400; }
 
