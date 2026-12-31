@@ -255,8 +255,7 @@ export default function Page() {
           <p className="section-label">Connect</p>
           <h2 className="section-title">Let&apos;s talk.</h2>
           <p className="contact-body">
-            Whether it&apos;s a capital decision, an operation that needs rethinking, or a
-            read on where the market is going, we&apos;re glad to hear from you.
+            What are you trying to accomplish, and what&apos;s standing in the way?
           </p>
           <a href="mailto:connect@marine-street.com" className="contact-email">
             connect@marine-street.com
