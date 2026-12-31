@@ -175,7 +175,7 @@ export default function Page() {
         <div className="container">
           <p className="section-label">Principals</p>
           <p className="principals-lede">
-            We help companies rethink what’s possible and build the capabilities to achieve it.
+            We help companies expand the scope of what’s possible.
           </p>
           <div className="principals-grid">
             <div>
