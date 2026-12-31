@@ -54,7 +54,7 @@ export default function Page() {
               <span className="flow-mark" aria-hidden="true"><b>{"/"}</b></span>
               <h3>Advise</h3>
               <p>
-                Strategic partnership for companies and real estate firms navigating complexity. We advise executive teams, boards and investors on real estate strategy, capital markets and technology. We work alongside management to execute strategy, extend the reach of senior judgment and, where needed, provide fractional executive leadership.
+                We advise executive teams, boards and investors on real estate strategy, capital markets and technology. We work alongside management to execute strategy, extend the reach of senior judgment and, where needed, provide fractional executive leadership.
               </p>
             </li>
             <li className="flow-step">
