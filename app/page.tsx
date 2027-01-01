@@ -15,7 +15,7 @@ const tileColors = ["", "#29454b", "#315b50", "#438061", "#72a782", "#b7ceb0", "
 
 function TesseraMosaic() {
   return (
-    <svg className="tessera-mosaic" viewBox="0 0 179 62" preserveAspectRatio="xMaxYMid meet" aria-hidden="true">
+    <svg className="solution-mark" viewBox="0 0 179 62" preserveAspectRatio="xMaxYMid meet" aria-hidden="true">
       {mosaicRows.map((row, y) => (
         <g key={y} transform={`translate(0 ${y * 9})`}>
           {Array.from(row, (tile, x) => tile === " " ? null : (
@@ -23,6 +23,40 @@ function TesseraMosaic() {
           ))}
         </g>
       ))}
+    </svg>
+  );
+}
+
+// Echo the connected points on Alan’s landing page.
+function AlanNetwork() {
+  return (
+    <svg aria-hidden="true" className="solution-mark" viewBox="0 0 120 42" preserveAspectRatio="xMaxYMid meet" fill="none">
+      <g stroke="#81bbbc" strokeWidth="1" strokeLinejoin="round">
+        <path opacity=".36" d="M4 24 25 10 42 31 57 6 79 26 98 11 115 23 93 36 79 26 62 36 42 31 18 35 25 10 57 6 98 11 93 36M4 24 42 31 79 26 115 23M25 10 79 26"/>
+        <path opacity=".64" d="M4 24 25 10 42 31 68 18 98 11 115 23 M57 6 68 18 79 26 93 36 M68 18 62 36"/>
+      </g>
+      <path stroke="#d7b16a" opacity=".65" d="M4 24Q33 4 68 18Q85 24 98 11"/>
+      <g fill="#80b0b4">
+        <circle cx="4" cy="24" r="1.8"/>
+        <circle cx="25" cy="10" r="2.4"/>
+        <circle cx="18" cy="35" r="1.6"/>
+        <circle cx="57" cy="6" r="2"/>
+        <circle cx="62" cy="36" r="1.8"/>
+        <circle cx="79" cy="26" r="2.3"/>
+        <circle cx="93" cy="36" r="1.9"/>
+        <circle cx="115" cy="23" r="1.8"/>
+      </g>
+      <g stroke="#dbb465" strokeOpacity=".52" fill="#1b2a39">
+        <circle cx="42" cy="31" r="6"/>
+        <circle cx="68" cy="18" r="7"/>
+        <circle cx="98" cy="11" r="6"/>
+        <circle cx="68" cy="18" r="10.5" strokeOpacity=".22"/>
+      </g>
+      <g fill="#ddb566">
+        <circle cx="42" cy="31" r="2.6"/>
+        <circle cx="68" cy="18" r="3.1"/>
+        <circle cx="98" cy="11" r="2.6"/>
+      </g>
     </svg>
   );
 }
@@ -153,7 +187,7 @@ export default function Page() {
           </div>
           <div className="solutions-grid">
             <article>
-              <h3 className="tessera-heading">Tessera<TesseraMosaic /></h3>
+              <h3 className="solution-heading">Tessera<TesseraMosaic /></h3>
               <h4>Firm memory for real estate investors and operators</h4>
               <p>Every relationship, conversation, investment and decision is a piece of a larger picture.</p>
               <p>Tessera brings those pieces together across the tools and systems your team already uses. By connecting people, properties, markets and capital, your firm can uncover relationships, recognize opportunities earlier and apply its collective experience to each new decision.</p>
@@ -161,7 +195,7 @@ export default function Page() {
               <a href="https://tess.marine-street.com/landing">Explore Tessera <span aria-hidden="true">↗</span></a>
             </article>
             <article>
-              <h3>Alan</h3>
+              <h3 className="solution-heading">Alan<AlanNetwork /></h3>
               <h4>Connected intelligence for multi-site businesses</h4>
               <p>Every decision about growth, capital and real estate has implications across your business.</p>
               <p>Alan connects financial performance, operations and real estate across the systems your team uses, helping you uncover opportunities, anticipate risks and understand how decisions in one part of the business affect another.</p>
