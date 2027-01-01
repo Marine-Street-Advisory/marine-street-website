@@ -106,7 +106,9 @@ section { padding: var(--space-xl) 0; }
 .view-points { list-style: none; border-top: 2px solid var(--warm); }
 .view-points li { display: grid; grid-template-columns: 2.4rem minmax(0, 1fr); gap: 1.1rem; padding: 1.45rem 0; border-bottom: 1px solid var(--mist); }
 .view-number { font-family: var(--font-display); font-size: 1.25rem; line-height: 1.4; color: var(--stone); }
-.view-points p { font-family: var(--font-display); font-size: clamp(1.25rem, 1.8vw, 1.6rem); line-height: 1.35; color: var(--navy); }
+.view-lede { margin-top: 1.5rem; color: var(--slate); max-width: 36ch; }
+.view-points p { margin-top: .45rem; color: var(--slate); }
+.view-points h3 { font-weight: 400; text-wrap: balance; font-family: var(--font-display); font-size: clamp(1.25rem, 1.8vw, 1.6rem); line-height: 1.35; color: var(--navy); }
 
 /* PRINCIPALS */
 .principals { background: var(--navy); color: var(--white); }
@@ -122,6 +124,7 @@ section { padding: var(--space-xl) 0; }
 .principal-link a { color: var(--silver); }
 .principal-link a:hover { color: var(--white); }
 .principal-bio { font-size: 1rem; color: var(--mist); margin-top: 1.5rem; }
+.principal-bio p + p { margin-top: 1rem; }
 .principal-meta { font-size: .95rem; color: var(--silver); margin-top: 1rem; }
 .principal-meta strong { color: var(--mist); font-weight: 400; }
 
@@ -142,6 +145,31 @@ footer a:hover { color: var(--navy); }
 @media (prefers-reduced-motion: no-preference) {
   .settle { animation: settle .9s var(--ease) both; }
   .settle-2 { animation-delay: .08s } .settle-3 { animation-delay: .16s } .settle-4 { animation-delay: .24s }
+}
+
+/* Keep both examples close enough to compare, with direct links to each site. */
+section[id] { scroll-margin-top: 4.8rem; }
+.solutions { background: var(--navy); color: var(--white); }
+.solutions-intro, .solutions-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 4rem; }
+.solutions-intro { align-items: end; margin-bottom: 3.5rem; }
+.solutions .section-label { color: var(--warm); }
+.solutions .section-title { color: var(--white); margin: 0; max-width: 19ch; }
+.solutions-intro > p, .solutions-grid p { color: var(--mist); }
+.solutions article { border-top: 1px solid var(--warm); padding-top: 2rem; display: flex; flex-direction: column; align-items: flex-start; }
+.solutions h3 { font: 400 2.15rem/1.1 var(--font-display); }
+.solution-heading { display: flex; align-items: center; justify-content: space-between; width: 100%; }
+.solution-mark { width: min(42%, 9.5rem); height: 1.1em; }
+.solutions + .principals { border-top: 1px solid var(--slate); }
+.solutions h4 { font: 500 1rem/1.45 var(--font-body); color: var(--warm); margin: .65rem 0 1.25rem; }
+.solutions-grid p { margin-bottom: 1.5rem; }
+.solutions a { color: var(--white); display: inline-flex; align-items: center; gap: .7rem; margin-top: auto; border-bottom: 1px solid var(--warm); padding: .4rem 0; }
+.solutions a:hover { color: var(--warm); text-decoration: none; }
+.solutions a:focus-visible { outline-color: var(--warm); }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+@media (min-width: 981px) and (max-width: 1100px) { .nav-links { gap: 1rem; } }
+@media (max-width: 760px) {
+  .solutions-intro, .solutions-grid { grid-template-columns: 1fr; gap: 2rem; }
+  .solutions-intro { gap: 1rem; margin-bottom: 2rem; }
 }
 
 /* RESPONSIVE */

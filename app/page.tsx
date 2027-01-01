@@ -1,6 +1,66 @@
 import Image from "next/image";
 import Nav from "./components/Nav";
 
+// Scattered tiles resolve into the greens and gold of Tessera’s mosaic.
+const mosaicRows = [
+  "    1   1  23 324 1 ",
+  " 1   2  21344235431 ",
+  "   1  3342543346332 ",
+  "1   2432463425534421",
+  "  2  1325435533242  ",
+  "    1  23233462 31  ",
+  "      1 1 22 13  1  ",
+];
+const tileColors = ["", "#29454b", "#315b50", "#438061", "#72a782", "#b7ceb0", "#e3bd78"];
+
+function TesseraMosaic() {
+  return (
+    <svg className="solution-mark" viewBox="0 0 179 62" preserveAspectRatio="xMaxYMid meet" aria-hidden="true">
+      {mosaicRows.map((row, y) => (
+        <g key={y} transform={`translate(0 ${y * 9})`}>
+          {Array.from(row, (tile, x) => tile === " " ? null : (
+            <rect key={x} x={x * 9} width="7" height="7" rx="1.35" fill={tileColors[Number(tile)]} />
+          ))}
+        </g>
+      ))}
+    </svg>
+  );
+}
+
+// Echo the connected points on Alan’s landing page.
+function AlanNetwork() {
+  return (
+    <svg aria-hidden="true" className="solution-mark" viewBox="0 0 120 42" preserveAspectRatio="xMaxYMid meet" fill="none">
+      <g stroke="#81bbbc" strokeWidth="1" strokeLinejoin="round">
+        <path opacity=".36" d="M4 24 25 10 42 31 57 6 79 26 98 11 115 23 93 36 79 26 62 36 42 31 18 35 25 10 57 6 98 11 93 36M4 24 42 31 79 26 115 23M25 10 79 26"/>
+        <path opacity=".64" d="M4 24 25 10 42 31 68 18 98 11 115 23 M57 6 68 18 79 26 93 36 M68 18 62 36"/>
+      </g>
+      <path stroke="#d7b16a" opacity=".65" d="M4 24Q33 4 68 18Q85 24 98 11"/>
+      <g fill="#80b0b4">
+        <circle cx="4" cy="24" r="1.8"/>
+        <circle cx="25" cy="10" r="2.4"/>
+        <circle cx="18" cy="35" r="1.6"/>
+        <circle cx="57" cy="6" r="2"/>
+        <circle cx="62" cy="36" r="1.8"/>
+        <circle cx="79" cy="26" r="2.3"/>
+        <circle cx="93" cy="36" r="1.9"/>
+        <circle cx="115" cy="23" r="1.8"/>
+      </g>
+      <g stroke="#dbb465" strokeOpacity=".52" fill="#1b2a39">
+        <circle cx="42" cy="31" r="6"/>
+        <circle cx="68" cy="18" r="7"/>
+        <circle cx="98" cy="11" r="6"/>
+        <circle cx="68" cy="18" r="10.5" strokeOpacity=".22"/>
+      </g>
+      <g fill="#ddb566">
+        <circle cx="42" cy="31" r="2.6"/>
+        <circle cx="68" cy="18" r="3.1"/>
+        <circle cx="98" cy="11" r="2.6"/>
+      </g>
+    </svg>
+  );
+}
+
 export default function Page() {
   return (
     <>
@@ -13,8 +73,7 @@ export default function Page() {
             Marine Street solves complexity for companies that touch real estate.
           </h1>
           <p className="hero-sub settle settle-3">
-            We provide outsourced real estate leadership and hands-on engineering for midsize
-            companies, working alongside the people who know the business.
+            We provide senior real estate leadership, strategic advisory and hands-on engineering, working alongside the people who know your business.
           </p>
           <a href="#contact" className="hero-cta settle settle-4">Let&apos;s Connect</a>
         </div>
@@ -29,30 +88,21 @@ export default function Page() {
               <span className="flow-mark" aria-hidden="true"><b>{"/"}</b></span>
               <h3>Advise</h3>
               <p>
-                Strategic partnership for companies and real estate firms navigating
-                complexity. Outsourced chief investment officer and head of real estate roles, board support,
-                capital markets strategy and execution, and hands-on technology implementation
-                for firms that know they need to move and aren&apos;t sure where to start.
+                We advise executive teams, boards and investors on real estate strategy, capital markets and technology. We work alongside management to execute strategy, extend the reach of senior judgment and, where needed, provide fractional executive leadership.
               </p>
             </li>
             <li className="flow-step">
               <span className="flow-mark" aria-hidden="true">{"/"}<b>{"/"}</b></span>
               <h3>Build</h3>
               <p>
-                Build is a continuation of the advisory work: our own products, plus solutions
-                engineered for each client, all grounded in 20+ years of real estate experience.
-                It evolves as the business does, and we&apos;re there to help navigate
-                complexity across the life of the firm.
+                We bring real estate experience and systems engineering together to solve business problems, working alongside your team from strategy through implementation. We evaluate and connect existing technology, design custom software solutions and build automation and AI capabilities around the way your business operates.
               </p>
             </li>
             <li className="flow-step">
               <span className="flow-mark" aria-hidden="true">{"//"}<b>{"/"}</b></span>
               <h3>Invest</h3>
               <p>
-                The intersection of real estate and technology that we and our clients live in
-                every day, from assets where power and energy drive the value to companies
-                building for real estate. We invest alongside the people and platforms we work
-                with.
+                We invest alongside the operators and platforms we work with, where real estate and technology intersect. We look for opportunities where our operating experience and technical expertise give us a deeper understanding of risk and a distinct advantage in creating value.
               </p>
             </li>
           </ol>
@@ -66,22 +116,13 @@ export default function Page() {
             <div className="audience-card">
               <h3>Companies That Use Real Estate</h3>
               <p>
-                Multi-site companies whose locations drive the business, often 20 to 150 of
-                them, from logistics and 3PL to retail and restaurants. We act as your
-                outsourced head of real estate: portfolio strategy, renewals, negotiation and
-                site selection, without adding headcount. Behind it sits a single source of
-                record. Every lease, site and capital decision lives in one place, with real
-                estate intelligence your CEO, CFO and board can rely on.
+                We work with multi-site businesses across logistics, retail and restaurants. We help leadership teams connect operating performance, real estate strategy and capital allocation to determine where to grow, reinvest or exit. We design and implement technology solutions, support existing teams and serve as a fractional Head of Real Estate when needed.
               </p>
             </div>
             <div className="audience-card">
               <h3>Real Estate Investors &amp; Operators</h3>
               <p>
-                LP investors, operators and family offices, with particular focus on firms
-                with 5 to 20 deal principals. We work across the firm, from technology strategy
-                and implementation to relationship and market intelligence, deal flow and
-                diligence, so the context behind every relationship and deal compounds inside
-                the firm.
+                We work with investors, operators and family offices to refine investment strategy, allocate capital and improve execution. We design and implement technology solutions that connect relationships, investment decisions and operating performance. We also provide transaction support and fractional investment leadership.
               </p>
             </div>
           </div>
@@ -93,14 +134,75 @@ export default function Page() {
           <div className="view-intro">
             <p className="section-label">Technology and adoption</p>
             <h2 className="section-title" id="view-heading">A View from Our Seat</h2>
+            <p className="view-lede">Real estate runs on judgment and relationships built over years. Technology should give your people more time for both.</p>
           </div>
           <ol className="view-points">
-            <li><span className="view-number" aria-hidden="true">01</span><p>Extend the team’s judgment and help it improve</p></li>
-            <li><span className="view-number" aria-hidden="true">02</span><p>Give people more time for decisions and relationships</p></li>
-            <li><span className="view-number" aria-hidden="true">03</span><p>Turn what the team creates into knowledge the firm can use</p></li>
-            <li><span className="view-number" aria-hidden="true">04</span><p>Keep control as the tools change</p></li>
-            <li><span className="view-number" aria-hidden="true">05</span><p>Start with one part of the business</p></li>
+            <li>
+              <span className="view-number" aria-hidden="true">01</span>
+              <div>
+                <h3>Technology should multiply human interaction.</h3>
+                <p>Let the system pull together the last three conversations. Make time for the fourth.</p>
+              </div>
+            </li>
+            <li>
+              <span className="view-number" aria-hidden="true">02</span>
+              <div>
+                <h3>Extend the reach of your best judgment.</h3>
+                <p>Make the experience of your senior people available to everyone responsible for carrying out your strategy.</p>
+              </div>
+            </li>
+            <li>
+              <span className="view-number" aria-hidden="true">03</span>
+              <div>
+                <h3>Connect what your firm knows.</h3>
+                <p>Bring relationships, information and decisions together so people can see what changed, who is responsible and what needs attention.</p>
+              </div>
+            </li>
+            <li>
+              <span className="view-number" aria-hidden="true">04</span>
+              <div>
+                <h3>Make each decision improve the next.</h3>
+                <p>Compare what you expected with what happened. Carry that experience into the next decision.</p>
+              </div>
+            </li>
+            <li>
+              <span className="view-number" aria-hidden="true">05</span>
+              <div>
+                <h3>Keep what your firm learns.</h3>
+                <p>Your knowledge, methods and operating history should stay with your organization as people and technology change.</p>
+              </div>
+            </li>
           </ol>
+        </div>
+      </section>
+
+      <section className="solutions" id="solutions" aria-labelledby="solutions-heading">
+        <div className="container">
+          <div className="solutions-intro">
+            <div>
+              <p className="section-label">Solutions</p>
+              <h2 className="section-title" id="solutions-heading">Built around your business. Designed to evolve with it.</h2>
+            </div>
+            <p>Tessera and Alan are solutions we build around your business. We work directly with your team to design, implement and continuously improve them as your strategy and priorities evolve.</p>
+          </div>
+          <div className="solutions-grid">
+            <article>
+              <h3 className="solution-heading">Tessera<TesseraMosaic /></h3>
+              <h4>Firm memory for real estate investors and operators</h4>
+              <p>Every relationship, conversation, investment and decision is a piece of a larger picture.</p>
+              <p>Tessera brings those pieces together across the tools and systems your team already uses. By connecting people, properties, markets and capital, your firm can uncover relationships, recognize opportunities earlier and apply its collective experience to each new decision.</p>
+              <p>Marine Street builds and maintains Tessera around your firm, incorporating automation and specialized AI agents to extend the reach of your team and give your people more time for the relationships and decisions that matter most.</p>
+              <a href="https://tess.marine-street.com/landing">Explore Tessera <span aria-hidden="true">↗</span></a>
+            </article>
+            <article>
+              <h3 className="solution-heading">Alan<AlanNetwork /></h3>
+              <h4>Connected intelligence for multi-site businesses</h4>
+              <p>Every decision about growth, capital and real estate has implications across your business.</p>
+              <p>Alan connects financial performance, operations and real estate across the systems your team uses, helping you uncover opportunities, anticipate risks and understand how decisions in one part of the business affect another.</p>
+              <p>Marine Street builds and manages Alan around your organization, extending the reach of your team’s judgment and freeing leadership to focus on growing the business.</p>
+              <a href="https://alan.marine-street.com/">Explore Alan <span aria-hidden="true">↗</span></a>
+            </article>
+          </div>
         </div>
       </section>
 
@@ -108,9 +210,7 @@ export default function Page() {
         <div className="container">
           <p className="section-label">Principals</p>
           <p className="principals-lede">
-            Every real estate decision now comes with a technology decision.
-            <br />
-            We bring senior judgment to both.
+            We help companies expand the scope of what’s possible.
           </p>
           <div className="principals-grid">
             <div>
@@ -126,20 +226,23 @@ export default function Page() {
                   </p>
                 </div>
               </div>
-              <p className="principal-bio">
-                Jeremy helps companies navigate complex real estate decisions and put
-                strategy into practice. He brings twenty years of real estate experience,
-                including fourteen in institutional investing and more than $3 billion in
-                debt and equity transactions. As Managing Director at Rialto Capital
-                Management, he led West Coast investment strategy, following
-                earlier roles at J.P. Morgan and
-                Macerich. At Marine Street, he helps owners and leadership teams navigate
-                shifting markets and identify opportunities to improve the business. He
-                develops practical solutions that connect real estate strategy, technology,
-                and day-to-day operations.
-              </p>
+              <div className="principal-bio">
+                <p>
+                  Jeremy brings 20 years of experience in real estate investing, capital
+                  markets and operations, including 14 years at Rialto Capital Management and
+                  more than $3 billion in debt and equity transactions. As Managing Director,
+                  he led Rialto’s West Coast investment strategy, following earlier roles at
+                  J.P. Morgan and Macerich.
+                </p>
+                <p>
+                  At Marine Street, Jeremy works directly with executives, boards and
+                  investors to refine strategy, allocate capital and improve execution. He
+                  helps identify where technology can extend the reach of experienced judgment
+                  across an organization.
+                </p>
+              </div>
               <p className="principal-meta">
-                Capital markets, portfolio strategy, and operating execution.
+                Real estate strategy, capital markets and executive leadership.
                 <br />
                 <strong>MBA, Columbia Business School.</strong>
               </p>
@@ -157,18 +260,24 @@ export default function Page() {
                   </p>
                 </div>
               </div>
-              <p className="principal-bio">
-                Matt builds the systems that actually change the way teams work—reliable,
-                intuitive, and intelligent. He led system architecture for platforms used
-                across numerous products, at the nexus of software and hardware. Drawing
-                on years in the smart-hardware startup space, he helps businesses distinguish
-                what technology makes possible from what will actually prove useful. At
-                Marine Street, he embeds industry expertise into scalable, intelligent
-                software that fits how a business operates and expands what its teams can do.
-              </p>
+              <div className="principal-bio">
+                <p>
+                  Matt is a systems engineer with experience leading the development of
+                  technology platforms spanning hardware and software. His background in the
+                  smart-hardware industry informs how he evaluates emerging technologies and
+                  their practical applications.
+                </p>
+                <p>
+                  At Marine Street, Matt works directly with leadership teams to shape
+                  technology strategy, evaluate existing systems and determine which
+                  technology solutions are worth the investment. He leads the design,
+                  integration and implementation of custom solutions that expand what an
+                  organization can accomplish.
+                </p>
+              </div>
               <p className="principal-meta">
-                System architecture, data systems, infrastructure, tooling, and
-                engineering rigor.{' '}
+                Technology strategy, systems architecture and engineering.
+                <br />
                 <strong>MS, Columbia School of Engineering and Applied Sciences.</strong>
               </p>
             </div>
@@ -181,8 +290,7 @@ export default function Page() {
           <p className="section-label">Connect</p>
           <h2 className="section-title">Let&apos;s talk.</h2>
           <p className="contact-body">
-            Whether it&apos;s a capital decision, an operation that needs rethinking, or a
-            read on where the market is going, we&apos;re glad to hear from you.
+            What are you trying to accomplish, and what&apos;s standing in the way?
           </p>
           <a href="mailto:connect@marine-street.com" className="contact-email">
             connect@marine-street.com

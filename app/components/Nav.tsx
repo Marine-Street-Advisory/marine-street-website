@@ -6,6 +6,7 @@ const LINKS = [
   { href: "#execute", label: "How We Execute" },
   { href: "#audience", label: "Who It's For" },
   { href: "#view", label: "Our View" },
+  { href: "#solutions", label: "Solutions" },
   { href: "#principals", label: "Principals" },
 ];
 
@@ -20,8 +21,7 @@ export default function Nav() {
   }, []);
 
   const go = (e: React.MouseEvent<HTMLAnchorElement>, href: string) => {
-    e.preventDefault();
-    document.querySelector(href)?.scrollIntoView({ behavior: "smooth", block: "start" });
+    if (e.defaultPrevented || !document.querySelector(href)) return;
     setMobileOpen(false);
   };
 
